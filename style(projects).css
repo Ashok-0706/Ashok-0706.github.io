@@ -52,3 +52,39 @@ body {
     object-fit: contain;
     
 }
+
+/* ===== Responsive additions (nothing above is changed) ===== */
+
+/* Laptops and smaller desktops */
+@media screen and (min-width: 1025px) and (max-width: 1750px) {
+    body { overflow-y: auto; }
+    #project_column1 { width: 94%; }
+    #pro1, #pro2 { flex: 1; min-width: 0; margin: 100px 3% 0; left: 0; }
+    #pro_img { max-width: 90%; }
+}
+
+/* Phones and tablets */
+@media screen and (max-width: 1024px) {
+    body { overflow-y: auto; }
+    #title { font-size: clamp(2.5rem, 12vw, 4.5rem); margin: 24px 0; }
+    #project_column1 {
+        width: calc(100% - 24px);
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 12px;
+        margin-bottom: 24px;
+    }
+    #pro1, #pro2 {
+        width: 100%;
+        max-width: 560px;
+        height: auto;
+        margin: 0;
+        position: static;
+        padding: 0 12px 20px;
+        box-sizing: border-box;
+    }
+    #pro1 h1, #pro2 h1 { font-size: clamp(1.4rem, 6vw, 2rem); }
+    #pro_img { display: block; width: 100%; max-width: 400px; height: auto; margin: 0 auto 12px; }
+}
