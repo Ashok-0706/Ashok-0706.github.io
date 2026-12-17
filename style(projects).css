@@ -1,0 +1,54 @@
+body {
+    font-family: 'Lobster Two', cursive;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    background-color: rgba(241, 226, 202, 1);
+}
+
+#title{
+    font-weight: 900;
+    font-size: 500%;
+    color: rgba(38, 59, 50, 1);
+}
+#project_column1{
+    background-color: rgba(112, 76, 59, 1);
+    width: 1700px;
+    height: 600px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+}
+#pro1{
+    width: 600px;
+    height: 500px;
+    background-color: rgba(208, 191, 168, 1);
+    margin: 100px;
+    position: relative;
+    bottom: 50px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px 0px;
+    display: flex;
+    flex-direction: column;
+}
+#pro2{
+    width: 600px;
+    height: 500px;
+    background-color: rgba(208, 191, 168, 1);
+    margin: 100px;
+    position: relative;
+    bottom: 50px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px 0px;
+    display: flex;
+    flex-direction: column;
+    left: 5%;
+}
+#pro_img{
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    
+}
